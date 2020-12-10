@@ -19,7 +19,7 @@ Le choix est fait de garder le terme anglais pour plus de clarté. Il est préf�
 - **Cryptocurrencies (EN) : Cryptomonnaies (FR)**  
 Usage courant désormais.
 
-- **Mining (EN) : Minage (FR)**  
+- **Mining (EN) : Minage ou Extraction(FR)**  
 Vérifier l'usage courant  
 *Ex : In fact, bitcoins are created through an extremely resource-intensive process called **mining** *
 
